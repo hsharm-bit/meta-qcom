@@ -21,4 +21,5 @@ SRC_URI:append:qcom = " \
     file://0003-bearer-qmi-use-BindMuxDataPort-for-BAM-DMUX-WDS-client.patch \
     file://0004-plugins-qcom-soc-send-DPM-open-port-during-enabling.patch \
     file://0005-plugins-qcom-soc-replace-sio_port_per_port_number.patch \
+    file://0006-port-qmi-allow-setting-initial-mux-id-value-when-usi.patch \
 "
